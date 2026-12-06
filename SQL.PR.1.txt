@@ -192,11 +192,6 @@ SELECT
 FROM OrderDetails
 WHERE Product_ID = 101;
 
-
--- ==========================================
--- 5. JOIN OPERATIONS
--- ==========================================
-
 -- Customers with their Orders
 
 SELECT
@@ -217,11 +212,6 @@ SELECT
 FROM Products
 INNER JOIN OrderDetails
 ON Products.Product_ID = OrderDetails.Product_ID;
-
-
--- ==========================================
--- 6. FINAL DATABASE OUTPUT
--- ==========================================
 
 SELECT * FROM Customers;
 SELECT * FROM Orders;
