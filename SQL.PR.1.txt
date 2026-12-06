@@ -1,6 +1,5 @@
 -- ==========================================
 -- PR.1 DATA DIGGER - SQL PROJECT
--- E-COMMERCE DATABASE MANAGEMENT
 -- ==========================================
 
 -- 1. CUSTOMERS TABLE
